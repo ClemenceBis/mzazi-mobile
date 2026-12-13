@@ -1,0 +1,12 @@
+[build]
+  command = "npm ci && npx expo export --platform web"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Version web de l'application mobile (installable comme PWA).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

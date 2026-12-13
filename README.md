@@ -1,5 +1,19 @@
 # Welcome to your Expo app 👋
 
+## Mzazi — application patiente
+
+Cette application Expo/React Native est l'espace **patiente** de Mzazi : inscription,
+suivi de grossesse, symptômes, rendez-vous, résultats et chatbot.
+
+### Déploiement gratuit
+
+- **PWA web** : `netlify.toml` configure l'export Expo web pour Netlify.
+  Renseigner `EXPO_PUBLIC_API_URL` avec l'URL publique de l'API.
+- **APK Android** : `eas.json` définit le profil `preview` (APK en distribution
+  interne) ; lancer `eas build -p android --profile preview`.
+
+La procédure complète est décrite dans le guide `DEPLOIEMENT.md` fourni à la racine du dépôt.
+
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
