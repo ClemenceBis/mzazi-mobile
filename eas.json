@@ -1,10 +1,13 @@
-{
+﻿{
   "cli": {
     "version": ">= 16.0.0"
   },
   "build": {
     "preview": {
       "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://mzazi-api.onrender.com/api"
+      },
       "android": {
         "buildType": "apk"
       }

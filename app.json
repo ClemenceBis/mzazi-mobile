@@ -47,6 +47,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4c2a7a0f-b06e-47b2-aa13-5d070fae965d"
+      }
+    },
+    "owner": "clemencebis"
   }
 }
