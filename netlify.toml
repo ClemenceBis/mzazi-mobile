@@ -17,12 +17,12 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Si un ancien bundle JS est demande (cache navigateur/PWA), renvoyer une page claire
-# au lieu de renvoyer index.html avec un code 200.
+# Si un ancien bundle JS est demande (cache navigateur/PWA), charger un petit script
+# explicatif au lieu de renvoyer du HTML avec un code 200.
 [[redirects]]
-  from = "/_expo/*"
-  to = "/404.html"
-  status = 404
+  from = "/_expo/static/js/*"
+  to = "/bundle-missing.js"
+  status = 200
 
 [[redirects]]
   from = "/*"
